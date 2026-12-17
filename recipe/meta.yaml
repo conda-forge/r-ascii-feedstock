@@ -3,7 +3,7 @@
 
 package:
   name: r-ascii
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 13459e7a6ab25014c72dc3e435c1b8685b85622aaf51cee430aeecab1918e3f2
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
